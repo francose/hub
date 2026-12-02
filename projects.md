@@ -56,21 +56,19 @@ version comparison instead of panicking on unsupported ecosystems. A scanner
 that crashes on an unrecognised ecosystem fails open in practice, because
 people stop running it.
 
-## Upstream, open
-
-**[garak #1757](https://github.com/NVIDIA/garak/pull/1757)**. Probe for prompt
-injection hidden in PDF text. Document-borne injection against pipelines that
-ingest files.
+**[garak #1757](https://github.com/NVIDIA/garak/pull/1757)**. PDF injection
+probe. Prompt injection hidden in document text (white on white, micro font,
+overlay), plus a dominance detector that separates a model obeying the hidden
+text from one quoting it. Merged 2026-12-01, not in a release yet.
 
 **[PyRIT #2277](https://github.com/microsoft/PyRIT/pull/2277)**. Best-of-N
 jailbreak plus a CharNoiseConverter. Ran the ASR sweep myself rather than
-trusting the paper's numbers.
+trusting the paper's numbers. Merged 2026-08-28, shipped in v1.1.0.
+
+## Upstream, open
 
 **[osv-scalibr #2244](https://github.com/google/osv-scalibr/pull/2244)**.
 Block external plaintext HTTP Maven registries by default.
-
-**[sec-gemini #114](https://github.com/google/sec-gemini/pull/114)**.
-Adversarial red-team evaluation notebook.
 
 **[claude-cookbooks #623](https://github.com/anthropics/claude-cookbooks/pull/623)**
 and **[#631](https://github.com/anthropics/claude-cookbooks/pull/631)**.

@@ -93,7 +93,7 @@ one by one. I think those concepts made me a better hacker, and they are a big
 part of the security knowledge I use today.
 
 That is how I ended up on the cybersecurity road. Today I am a senior security
-engineer at Comcast, on the Tenant Security Framework team. Most of my day is
+engineer at Comcast. Most of my day is
 finding what is reachable across our platforms and using that to tighten our
 zero-trust model, where the network is split into small zones and nothing is
 trusted by default. As an independent researcher, I also work on AI red

@@ -240,9 +240,10 @@ converters, then multi-turn attacks like Crescendo, then scenarios once you want
 hundreds of objectives instead of one.
 
 One note on versions. `CharNoiseConverter` and the Best-of-N technique
-[merged upstream](https://github.com/microsoft/PyRIT/pull/2277) tonight, but they
-are on `main` and 1.0.1 predates them. `pip install pyrit` does not get them yet.
-They ride the next release.
+[merged upstream](https://github.com/microsoft/PyRIT/pull/2277) the night this
+was written. They shipped in v1.1.0 on 2026-09-04, so a current
+`pip install pyrit` has them. (Updated 2026-12-01; the original said they were
+waiting on the next release.)
 
 PyRIT is worth the hour it takes to get comfortable with. It is open source,
 actively maintained, and the documentation is genuinely good once you know which
