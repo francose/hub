@@ -61,7 +61,9 @@ scorer that counts refusals as wins, let a target grade its own output, skip
 reading the transcripts, and you can put almost any curve on a slide. The
 attack was the smaller problem.
 
-[PR #2277](https://github.com/microsoft/PyRIT/pull/2277)
+[PR #2277](https://github.com/microsoft/PyRIT/pull/2277). Status: merged
+2026-08-28 after a maintainer reshaped it onto PyRIT's technique abstraction,
+shipped in v1.1.0 on 2026-09-04.
 
 *The reader-facing version of this work,
 ["An attack success rate is not a property of a model"](https://jynx84999.substack.com/p/an-attack-success-rate-is-not-a-property),
