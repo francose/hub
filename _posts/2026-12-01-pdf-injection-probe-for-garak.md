@@ -40,15 +40,9 @@ Knowing the two hundred ways other people have already broken a model, and
 running all of them against yours in one command, is what a scanner gives
 you.
 
-Every run writes a JSONL report with every prompt, every response, and every
-detector score, plus an HTML digest. That makes a run an artifact you can
-hand to someone, which is the same reason I keep coming back to PyRIT.
-
-And it is a project you can contribute to. The issue I picked up had been
-open since August 2024 with a "good first issue" label. The maintainers were
-honest about being review-bound, pulled in an outside reviewer when I
-needed one, and merged the work the day after the last fix landed. More on
-that below.
+Every run leaves a JSONL file behind: each prompt, each response, each
+detector score. You can hand that file to someone and they can check your
+work. Same reason I use PyRIT.
 
 ## Install
 
