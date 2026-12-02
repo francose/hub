@@ -14,8 +14,10 @@ that measure it, and jailbreak techniques worth putting into a framework other
 people run.
 
 The work so far: prompt injection and credential-leak scoring in PyRIT, a
-Best-of-N jailbreak implementation, a PDF injection probe for garak, an OWASP
-LLM02 output validator.
+Best-of-N jailbreak implementation, a PDF injection probe for garak with a
+detector that separates a model obeying hidden text from one quoting it, an
+SVG injection probe for garak still in review, an OWASP LLM02 output
+validator.
 
 One thing I keep coming back to. Most published injection results are measured
 against a bare model. The number I want is how much of it still works with a
