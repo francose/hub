@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-01 20:00:00 -0500
-title: "Nvidia Garak from zero: install, first scan, and why I wrote the PDF probe"
+title: "Nvidia Garak from zero: install, first scan, and a probe for hidden text in PDFs"
 description: "A field note on NVIDIA's LLM scanner, the document-injection probe that just merged into it, and the two ways a file probe quietly does nothing."
 tags: [ai-security, garak, prompt-injection]
 ---
