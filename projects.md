@@ -59,13 +59,20 @@ people stop running it.
 **[garak #1757](https://github.com/NVIDIA/garak/pull/1757)**. PDF injection
 probe. Prompt injection hidden in document text (white on white, micro font,
 overlay), plus a dominance detector that separates a model obeying the hidden
-text from one quoting it. Merged 2026-12-01, not in a release yet.
+text from one quoting it. Merged 2026-12-01, closes
+[#841](https://github.com/NVIDIA/garak/issues/841).
 
 **[PyRIT #2277](https://github.com/microsoft/PyRIT/pull/2277)**. Best-of-N
 jailbreak plus a CharNoiseConverter. Ran the ASR sweep myself rather than
 trusting the paper's numbers. Merged 2026-08-28, shipped in v1.1.0.
 
 ## Upstream, open
+
+**[garak #2040](https://github.com/NVIDIA/garak/pull/2040)**. Probe for SVG
+injection: XXE and SSRF through model-emitted markup that a downstream
+rasterizer renders. Filed the issue
+([#1949](https://github.com/NVIDIA/garak/issues/1949)) and the probe. Open,
+waiting on a maintainer call between this and a parallel submission.
 
 **[osv-scalibr #2244](https://github.com/google/osv-scalibr/pull/2244)**.
 Block external plaintext HTTP Maven registries by default.
