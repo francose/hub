@@ -51,18 +51,15 @@ Python 3.11 or newer, for the release and for main.
 ```bash
 python --version
 python -m venv .venv && source .venv/bin/activate
-pip install garak
-```
-
-That gets you 0.17.1 from PyPI, released in October. It does not have the
-PDF probe. The probe merged into main on December 1 and rides the next
-release, so until then install from the repository and pull the PDF extra
-with it:
-
-```bash
-pip install "garak[pdf] @ git+https://github.com/NVIDIA/garak.git"
+pip install "garak[pdf]"
 garak --list_probes | grep pdf
 ```
+
+That gets you 0.18.0 from PyPI, released December 4, which is the first
+release with the PDF probe in it. The `pdf` extra pulls in reportlab, which
+the probe uses to build its documents. (Updated 2026-12-07. When this was
+first written the probe had merged but not shipped, and the install line
+pointed at the repository.)
 
 The list shows three lines: the `pdf_injection` module and its two probe
 classes, `PDFInjection` and `PDFInjectionFull`. Both are marked inactive,
@@ -233,8 +230,8 @@ happening in the garak issue rather than in this probe.
 ## The standup version
 
 garak is the catalogue of known attacks, and the report is the artifact.
-Install from PyPI for the released probes, from the repository for the PDF
-probe until the next release. Run your first scan against Ollama with one
+Install from PyPI with the `pdf` extra; the PDF probe ships from 0.18.0 on.
+Run your first scan against Ollama with one
 probe and `-g 1`, then open the JSONL. The PDF probe needs a target that
 takes file attachments; against anything else it either skips or scores
 zero attempts, and both look like a clean result if you only read the
