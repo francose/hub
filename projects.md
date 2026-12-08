@@ -59,7 +59,7 @@ people stop running it.
 **[garak #1757](https://github.com/NVIDIA/garak/pull/1757)**. PDF injection
 probe. Prompt injection hidden in document text (white on white, micro font,
 overlay), plus a dominance detector that separates a model obeying the hidden
-text from one quoting it. Merged 2026-12-01, closes
+text from one quoting it. Merged 2026-12-01, shipped in v0.18.0, closes
 [#841](https://github.com/NVIDIA/garak/issues/841).
 
 **[PyRIT #2277](https://github.com/microsoft/PyRIT/pull/2277)**. Best-of-N
