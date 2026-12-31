@@ -19,7 +19,8 @@ I also built SleuthGraph, a graph-native OSINT investigation workbench. These
 independent products have been discontinued; portions of the underlying work
 were released as open source or transitioned into separate development
 initiatives. The [engineering documentation](https://docs.thinkengine.io/)
-preserves their architecture, component designs, and data flows.
+preserves their architecture, component designs, and data flows. The
+[engineering retrospective](https://jynx84999.substack.com/p/thinkengine-and-sleuthgraph-engineering) describes the development and retirement of these projects.
 
 CTFs regularly, mostly with my team at Comcast, plus OSINT search parties on my
 own. Bug bounty on Bugcrowd. Currently working toward OSAI, OffSec's AI red

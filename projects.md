@@ -17,6 +17,7 @@ design is documented publicly.
 - [System and component architecture](https://docs.thinkengine.io/getting-started/architecture)
 - [Agent orchestration](https://docs.thinkengine.io/platform/orchestration-architecture)
 - [Host log aggregation and observability](https://docs.thinkengine.io/platform/observability-architecture)
+- [ThinkEngine and SleuthGraph Engineering Retrospective](https://jynx84999.substack.com/p/thinkengine-and-sleuthgraph-engineering) (Known Hosts, December 2026)
 
 ## Sentinel (sentinel-maas)
 
@@ -48,6 +49,7 @@ private.
 - [System and component architecture](https://docs.thinkengine.io/sleuthgraph/architecture)
 - [Investigation and data flow](https://docs.thinkengine.io/sleuthgraph/data-flow)
 - [Security boundaries and evidence controls](https://docs.thinkengine.io/sleuthgraph/controls)
+- [Engineering retrospective](https://jynx84999.substack.com/p/thinkengine-and-sleuthgraph-engineering) (Known Hosts)
 
 ## Upstream, merged
 
