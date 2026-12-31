@@ -60,6 +60,12 @@ The syscall side of it is written up with Todd Outten: whether a seccomp
 argument-inspection gate actually contains an agent, and what does. See
 [publications]({{ '/publications/' | relative_url }}).
 
+The study measures system-level behavior independently of the agent's reported
+results. This is also a broader systems engineering problem that connects to
+mathematical modeling and signal processing. Verification requires comparing
+observable behavior against defined constraints and accounting for the limits
+of the available evidence.
+
 ## Supply chain
 
 Contributions to Google's OSV tooling. A crash fix in the scanner's version
