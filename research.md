@@ -9,6 +9,8 @@ contribution, a tool, or a paper.
 
 ## Mathematical modeling and signal processing
 
+### Quantitative EEG and neurofeedback
+
 My earlier college research included quantitative EEG and neurofeedback.
 As part of a student research team, I investigated changes
 in brain activity and self-reported anxiety during infraslow fluctuation
@@ -20,10 +22,16 @@ efficacy.
 - [Conference abstract (In Vivo, 2019)](https://macub.org/wp-content/uploads/2019/02/Winter-2019-In-Vivo-010319b.pdf#page=65)
 - [Conference award record](https://macub.org/wp-content/uploads/2019/02/Winter-2019-In-Vivo-010319b.pdf#page=19)
 
-More recently, I have been experimenting with time-series forecasting on
-historical atmospheric carbon dioxide and sunspot records using TimesFM on
-a local CPU. These experiments are exploratory and are described in my
-[Grace retrospective](https://jynx84999.substack.com/p/ten-years-ago-i-built-an-ai-search).
+### Time-series forecasting
+
+Separately, I have been exploring how machine-learning models handle
+sequential numerical data. I ran exploratory forecasting experiments with
+TimesFM on historical atmospheric carbon dioxide measurements and sunspot
+records on a local CPU.
+
+These experiments prompted me to revisit Grace, my earlier machine-learning
+search engine. I discuss the forecasting experiments and their connection to
+that earlier work in my [Grace retrospective](https://jynx84999.substack.com/p/ten-years-ago-i-built-an-ai-search).
 
 ## Adversarial evaluation of LLM and agentic systems
 
