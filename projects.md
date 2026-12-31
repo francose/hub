@@ -146,9 +146,3 @@ use.
 
 **[jinx_web_framework](https://github.com/francose/jinx_web_framework)**.
 Express-inspired web framework for Go.
-
-**[myotis-theme](https://github.com/francose/myotis-theme)**. GNOME Terminal
-color theme and Git-aware zsh prompt.
-
-**[vagrant-vm-deployment](https://github.com/francose/vagrant-vm-deployment)**.
-Vagrant and VMware setup for a local Kali and Ubuntu lab.
