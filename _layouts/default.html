@@ -19,13 +19,7 @@
   <div class="folio">
     <span>No. {{ site.posts.size }}</span>
     <span class="folio-mid">Adversarial ML &middot; OSINT &middot; Supply chain</span>
-    <span>
-      {%- if site.posts.size > 0 -%}
-        Latest {{ site.posts.first.date | date: "%d %B %Y" }}
-      {%- else -%}
-        Est. 2026
-      {%- endif -%}
-    </span>
+    <span>Updated {{ site.time | date: "%d %B %Y" }}</span>
   </div>
 
   <nav class="sections" aria-label="Sections">
