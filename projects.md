@@ -82,6 +82,18 @@ trusting the paper's numbers. Merged 2026-08-28, shipped in v1.1.0.
 
 ## Upstream, open
 
+**[garak #2693](https://github.com/NVIDIA/garak/pull/2693)**. Adds a
+configurable thinking option for Ollama generators while preserving default
+behavior and checking client compatibility.
+
+**[garak #2645](https://github.com/NVIDIA/garak/pull/2645)**. Prevents
+thinking-only or token-limited empty Ollama responses from being scored as
+successful probe outcomes. Proposed change returns no scorable response.
+
+**[garak #2648](https://github.com/NVIDIA/garak/pull/2648)**. Adds a stricter
+translation-probe detector as a conservative lower bound on injection
+compliance. Evaluated using labeled outputs; precision and recall trade off.
+
 **[garak #2040](https://github.com/NVIDIA/garak/pull/2040)**. Probe for SVG
 injection: XXE and SSRF through model-emitted markup that a downstream
 rasterizer renders. Filed the issue
@@ -99,6 +111,14 @@ Multimodal prompt injection defense, and an LLM output security scanner.
 Deserialization typo and exclusion list fix.
 
 ## Mine
+
+**[llm-sandbox-cwe-research](https://github.com/francose/llm-sandbox-cwe-research)**.
+Code, data and experiments accompanying the agent-containment research.
+Evaluates security boundaries for untrusted code.
+
+**[garak-2451-labels](https://github.com/francose/garak-2451-labels)**.
+Labeled translation-probe outputs for evaluating false positives and the
+precision-recall tradeoff of injection detectors.
 
 **[guardrails-owasp-llm02](https://github.com/francose/guardrails-owasp-llm02)**.
 Guardrails AI validator for OWASP LLM02. Credential leaks, XSS, SQLi, shell
@@ -126,3 +146,9 @@ use.
 
 **[jinx_web_framework](https://github.com/francose/jinx_web_framework)**.
 Express-inspired web framework for Go.
+
+**[myotis-theme](https://github.com/francose/myotis-theme)**. GNOME Terminal
+color theme and Git-aware zsh prompt.
+
+**[vagrant-vm-deployment](https://github.com/francose/vagrant-vm-deployment)**.
+Vagrant and VMware setup for a local Kali and Ubuntu lab.
