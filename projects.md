@@ -6,36 +6,48 @@ permalink: /projects/
 
 ## ThinkEngine
 
-AI security platform. Agent orchestrator, remediation pipeline, multi-tenant
-isolation. Deployed and running. Lead and main contributor; it's being open
-sourced at Comcast.
+I led the development of an AI-native security operations platform, covering
+agent orchestration, security analytics, remediation workflows, and multi-tenant
+isolation. The independent hosted offering has been discontinued. Portions of
+the underlying work were released as open source or transitioned into separate
+development initiatives. Implementation is private; the historical engineering
+design is documented publicly.
 
-[docs](https://github.com/thinkengineio/docs)
+- [ThinkEngine engineering documentation](https://docs.thinkengine.io/)
+- [System and component architecture](https://docs.thinkengine.io/getting-started/architecture)
+- [Agent orchestration](https://docs.thinkengine.io/platform/orchestration-architecture)
+- [Host log aggregation and observability](https://docs.thinkengine.io/platform/observability-architecture)
 
-## sentinel-maas
+## Sentinel (sentinel-maas)
 
-Endpoint security agent, written in Go from scratch, cross-platform on macOS
-and Linux. Collects system and network telemetry, does CIS hardening checks,
-file integrity monitoring, vulnerability and threat detection, package and
-service inventory, and credential scanning. Ships remediation actions rather
-than only alerting.
+Endpoint security agent written in Go. The design collects system and network
+telemetry, supports integrity and posture checks, and aggregates findings into
+local evidence and the former fleet ingestion pipeline. Synthetic validation
+events were separated from live findings. Public distribution has ended; source
+is private.
 
-The part I like most is ATTM, an adversarial testing module built into the
-agent. It generates synthetic events mapped to 19 MITRE ATT&CK techniques and
-sends them through the real ingestion path, so you find out whether your
-detection and alerting actually fire instead of assuming they do. Everything it
-emits is tagged synthetic so it can't contaminate real findings.
+- [Sentinel runtime architecture](https://docs.thinkengine.io/sentinel/architecture)
+- [Sensor and data flows](https://docs.thinkengine.io/sentinel/sensor-data-flows)
+- [Historical fleet ingestion](https://docs.thinkengine.io/sentinel/fleet-architecture)
+- [Sentinel MCP bridge](https://docs.thinkengine.io/sentinel/mcp-architecture)
 
-Currently closed source.
+## Darius
 
-## Sleuthgraph
+Dynamic application security testing scanner, part of the former ThinkEngine
+suite. It is no longer publicly distributed; the [scanner architecture and
+finding lifecycle](https://docs.thinkengine.io/darius/architecture) are documented.
 
-Mine. Open-source OSINT investigation workbench, graph-native, organised around
-pivots rather than search results.
+## SleuthGraph
 
-- [sleuthgraph](https://github.com/thinkengineio/sleuthgraph): meta repo, docs, compose
-- [sleuthgraph-api](https://github.com/thinkengineio/sleuthgraph-api): FastAPI, Postgres + AGE, plugin SDK
-- [sleuthgraph-web](https://github.com/thinkengineio/sleuthgraph-web): Next.js, Cytoscape.js
+Graph-native OSINT investigation workbench I built around typed entities,
+relationships, cases, and evidence. The independent hosted service and source
+distribution have ended. The application and deployment repositories are
+private.
+
+- [Engineering overview](https://docs.thinkengine.io/sleuthgraph/overview)
+- [System and component architecture](https://docs.thinkengine.io/sleuthgraph/architecture)
+- [Investigation and data flow](https://docs.thinkengine.io/sleuthgraph/data-flow)
+- [Security boundaries and evidence controls](https://docs.thinkengine.io/sleuthgraph/controls)
 
 ## Upstream, merged
 

@@ -67,5 +67,6 @@ through walls is a collection capability whether anyone called it that or not.
 
 Passive collection, pivot chains, and documenting a finding so someone else can
 audit the reasoning. Also the product side of it:
-[Sleuthgraph]({{ '/projects/' | relative_url }}) is an open-source
-investigation workbench.
+[SleuthGraph](https://docs.thinkengine.io/sleuthgraph/overview) was my
+graph-native investigation workbench. The hosted offering and public software
+distribution ended; its engineering documentation remains public.

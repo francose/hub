@@ -53,18 +53,20 @@ learned where they break.
 
 ## Endpoint and detection
 
-[sentinel-maas]({{ '/projects/' | relative_url }}), my own agent. File
-integrity monitoring, CIS hardening checks, vulnerability and threat detection,
-credential scanning, and ATTM for firing synthetic ATT&CK techniques through
-the real ingestion path to confirm detections actually fire.
+[Sentinel](https://docs.thinkengine.io/sentinel/architecture), my former
+endpoint agent. Its design covered file integrity, posture and vulnerability
+checks, security telemetry, and synthetic validation of the detection path.
+The software is no longer distributed; its engineering documentation remains
+available.
 
 Building the detection and building the thing that tries to slip past it in the
 same codebase keeps both honest.
 
 ## OSINT
 
-[Sleuthgraph]({{ '/projects/' | relative_url }}), also mine. Graph-native
-investigation workbench organised around pivots instead of search results.
+[SleuthGraph](https://docs.thinkengine.io/sleuthgraph/overview), my former
+graph-native investigation workbench organised around pivots instead of search
+results. The public engineering documentation remains available after retirement.
 
 Beyond that: search operators first, and they stay the highest return per
 minute. Archive and cache retrieval for surfaces that have since locked down.

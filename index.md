@@ -13,12 +13,13 @@ for garak, crash and hardening fixes in Google's OSV tooling. I'd rather put a
 technique into a framework other people already run than publish a tool nobody
 installs.
 
-The rest of my time goes to building. sentinel-maas is an endpoint agent I
-wrote from scratch in Go, with an adversarial testing module that fires
-synthetic ATT&CK techniques through the real detection path to prove the
-pipeline works. Sleuthgraph is an open-source OSINT investigation workbench,
-graph-native and built around pivots. I lead ThinkEngine, which is being open
-sourced at Comcast.
+The rest of my time goes to building. I developed Sentinel, a Go endpoint
+security agent, and led ThinkEngine, an AI-native security operations platform.
+I also built SleuthGraph, a graph-native OSINT investigation workbench. These
+independent products have been discontinued; portions of the underlying work
+were released as open source or transitioned into separate development
+initiatives. The [engineering documentation](https://docs.thinkengine.io/)
+preserves their architecture, component designs, and data flows.
 
 CTFs regularly, mostly with my team at Comcast, plus OSINT search parties on my
 own. Bug bounty on Bugcrowd. Currently working toward OSAI, OffSec's AI red
