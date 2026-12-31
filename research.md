@@ -9,10 +9,10 @@ contribution, a tool, or a paper.
 
 ## Mathematical modeling and signal processing
 
-My earlier research included quantitative EEG and neurofeedback at Bergen
-Community College. As part of a student research team, I investigated changes
+My earlier college research included quantitative EEG and neurofeedback.
+As part of a student research team, I investigated changes
 in brain activity and self-reported anxiety during infraslow fluctuation
-training. Our poster received first place in the community-college
+training. Our poster received first place in its division of the
 Microbiology and Immunology category at the 2018 MACUB conference. The
 published abstract describes preliminary findings, not established clinical
 efficacy.

@@ -56,8 +56,8 @@ mode you picked.
 ## Conference abstracts and presentations
 
 **Quantitative EEG and infraslow fluctuation training**. Co-authored research
-poster, 51st MACUB Conference, October 27, 2018, Bergen Community College
-team. First place, community-college Microbiology and Immunology category.
+poster, 51st MACUB Conference, October 27, 2018. First place in the
+team’s division of the Microbiology and Immunology category.
 The preliminary abstract appeared in *In Vivo*, 40(2), p. 87 (Winter 2019).
 
 - [Published abstract](https://macub.org/wp-content/uploads/2019/02/Winter-2019-In-Vivo-010319b.pdf#page=65)

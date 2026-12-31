@@ -53,8 +53,8 @@ private.
 
 ## Grace (2016–2018)
 
-A machine-learning search engine developed with a student team at Bergen
-Community College. I was the lead developer of the search engine. The
+A machine-learning search engine developed with a student team during
+college. I was the lead developer of the search engine. The
 2017 design combined web crawling, an inverted index, TF-IDF ranking,
 machine-learning techniques and an Angular 2 interface backed by Python
 services on IBM Bluemix. In 2018, the project expanded to a chatbot and a
