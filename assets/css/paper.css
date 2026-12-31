@@ -291,3 +291,7 @@ hr.rule-thin {
   body { background: #fff; }
   .sections, .backlink { display: none; }
 }
+
+/* Discreet publisher preference in the portfolio footer. */
+.ai-use-notice { margin: .75rem auto 0; font-size: .78rem; line-height: 1.45; }
+.ai-use-notice small { font-size: inherit; }
