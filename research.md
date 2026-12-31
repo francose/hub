@@ -85,9 +85,29 @@ defender scanner in
 
 ## Passive RF sensing
 
-Presence and motion detection off WiFi signal analysis. No cameras, no
-wearables. I care about it as a privacy surface. Commodity hardware that senses
-through walls is a collection capability whether anyone called it that or not.
+Radio-frequency measurements are another form of time-series data. Changes in
+the physical environment can alter the strength and structure of a received
+wireless signal. The engineering question is how much the measurements can
+tell us about those changes, and how reliably.
+
+My [wifi_sense](https://github.com/francose/wifi_sense) project explores
+received signal strength (RSSI) and channel state information (CSI) as
+measurement sources. The prototype compares frequency-domain and
+time-frequency representations of signal variation. Its scope is
+experimental presence and motion sensing, not a validated measurement
+system.
+
+The main research questions are signal quality, interference, environmental
+variability, uncertainty and reproducibility. A change in a wireless
+measurement is not by itself proof of a particular physical event.
+Meaningful evaluation requires controlled, consent-based experiments and
+independent reference measurements.
+
+This connects to my broader interest in signal processing and robotic
+perception. An autonomous system needs to distinguish reliable sensor
+observations from noise and incomplete evidence. I am interested in how
+these measurements can be evaluated for that purpose, alongside the privacy
+and security implications of sensing physical environments.
 
 ## OSINT tradecraft
 
