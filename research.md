@@ -115,6 +115,14 @@ observations from noise and incomplete evidence. I am interested in how
 these measurements can be evaluated for that purpose, alongside the privacy
 and security implications of sensing physical environments.
 
+## Engineering laboratory documentation
+
+My [engineering lab documentation](https://github.com/francose/engineering-lab) covers exploratory radio receiver
+and LoRa studies, local connected-device management and control interfaces,
+and defensive application security. The reports distinguish recorded
+observations from hypotheses and proposed validation, and document limitations
+without disclosing private laboratory data.
+
 ## OSINT tradecraft
 
 Passive collection, pivot chains, and documenting a finding so someone else can

@@ -124,6 +124,10 @@ Deserialization typo and exclusion list fix.
 
 ## Mine
 
+**[engineering-lab](https://github.com/francose/engineering-lab)**.
+Selected engineering laboratory documentation for SDR signal analysis, LoRa
+mesh communications, connected-device security, and application security.
+
 **[llm-sandbox-cwe-research](https://github.com/francose/llm-sandbox-cwe-research)**.
 Code, data and experiments accompanying the agent-containment research.
 Evaluates security boundaries for untrusted code.
