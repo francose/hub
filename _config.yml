@@ -2,8 +2,8 @@ title: Jynx_84999 | Sadik Erisen
 description: Security research index. Adversarial ML, supply chain, OSINT tradecraft, and short findings.
 author: Sadik Erisen
 
-url: "https://francose.github.io"
-baseurl: "/hub"
+url: "https://sadikerisen.com"
+baseurl: ""
 
 header_pages:
   - research.md

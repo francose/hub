@@ -3,7 +3,7 @@
 Jekyll source for my research index and notes. Builds on GitHub Pages from
 `main`.
 
-Live at https://francose.github.io/hub/
+Live at https://sadikerisen.com/
 
 ## What goes here
 
@@ -72,4 +72,4 @@ bundle install
 bundle exec jekyll serve --drafts
 ```
 
-Then http://127.0.0.1:4000/hub/
+Then http://127.0.0.1:4000/
