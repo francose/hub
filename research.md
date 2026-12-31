@@ -7,6 +7,24 @@ permalink: /research/
 What I'm working on. Each area has something public attached to it: a
 contribution, a tool, or a paper.
 
+## Mathematical modeling and signal processing
+
+My earlier research included quantitative EEG and neurofeedback at Bergen
+Community College. As part of a student research team, I investigated changes
+in brain activity and self-reported anxiety during infraslow fluctuation
+training. Our poster received first place in the community-college
+Microbiology and Immunology category at the 2018 MACUB conference. The
+published abstract describes preliminary findings, not established clinical
+efficacy.
+
+- [Conference abstract (In Vivo, 2019)](https://macub.org/wp-content/uploads/2019/02/Winter-2019-In-Vivo-010319b.pdf#page=65)
+- [Conference award record](https://macub.org/wp-content/uploads/2019/02/Winter-2019-In-Vivo-010319b.pdf#page=19)
+
+More recently, I have been experimenting with time-series forecasting on
+historical atmospheric carbon dioxide and sunspot records using TimesFM on
+a local CPU. These experiments are exploratory and are described in my
+[Grace retrospective](https://jynx84999.substack.com/p/ten-years-ago-i-built-an-ai-search).
+
 ## Adversarial evaluation of LLM and agentic systems
 
 Most of my time. Injection that survives a real pipeline, scoring harnesses

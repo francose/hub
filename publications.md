@@ -52,3 +52,20 @@ The fourth program is the one worth reading. It leaks in every mode, including
 the safe ones, because a many-item pointer carries no length for the check to
 test against. The safety you get is a property of the type, not of the build
 mode you picked.
+
+## Conference abstracts and presentations
+
+**Quantitative EEG and infraslow fluctuation training**. Co-authored research
+poster, 51st MACUB Conference, October 27, 2018, Bergen Community College
+team. First place, community-college Microbiology and Immunology category.
+The preliminary abstract appeared in *In Vivo*, 40(2), p. 87 (Winter 2019).
+
+- [Published abstract](https://macub.org/wp-content/uploads/2019/02/Winter-2019-In-Vivo-010319b.pdf#page=65)
+- [Poster award record](https://macub.org/wp-content/uploads/2019/02/Winter-2019-In-Vivo-010319b.pdf#page=19)
+
+**Do More with Grace**. Co-authored project presentation, Enterprise
+Computing Community Conference, Marist College, June 2017. Historical
+machine-learning search engine design and implementation.
+
+- [Conference presentation slides](https://ecc.marist.edu/documents/745175/860856/Erisen.Sadik.+Grace+-+IBM+Presentation+2017-5%5B4%5D.pdf/4efdc75b-88fc-4156-99d8-86eb54cb97e3)
+- [Later project retrospective](https://jynx84999.substack.com/p/ten-years-ago-i-built-an-ai-search) (Known Hosts, November 2026)

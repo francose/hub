@@ -51,6 +51,18 @@ private.
 - [Security boundaries and evidence controls](https://docs.thinkengine.io/sleuthgraph/controls)
 - [Engineering retrospective](https://jynx84999.substack.com/p/thinkengine-and-sleuthgraph-engineering) (Known Hosts)
 
+## Grace (2016–2018)
+
+A machine-learning search engine developed with a student team at Bergen
+Community College. I was the lead developer of the search engine. The
+2017 design combined web crawling, an inverted index, TF-IDF ranking,
+machine-learning techniques and an Angular 2 interface backed by Python
+services on IBM Bluemix. In 2018, the project expanded to a chatbot and a
+mainframe-based prototype.
+
+- [2017 Enterprise Computing Community Conference presentation](https://ecc.marist.edu/documents/745175/860856/Erisen.Sadik.+Grace+-+IBM+Presentation+2017-5%5B4%5D.pdf/4efdc75b-88fc-4156-99d8-86eb54cb97e3)
+- [Grace retrospective](https://jynx84999.substack.com/p/ten-years-ago-i-built-an-ai-search) (Known Hosts, November 2026)
+
 ## Upstream, merged
 
 **[PyRIT #1704](https://github.com/microsoft/PyRIT/pull/1704)**. RegexScorer

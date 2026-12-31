@@ -22,6 +22,12 @@ initiatives. The [engineering documentation](https://docs.thinkengine.io/)
 preserves their architecture, component designs, and data flows. The
 [engineering retrospective](https://jynx84999.substack.com/p/thinkengine-and-sleuthgraph-engineering) describes the development and retirement of these projects.
 
+Before focusing on security engineering, I worked on machine-learning search
+through [Grace](https://jynx84999.substack.com/p/ten-years-ago-i-built-an-ai-search) (2016–2018) and collaborated on quantitative
+EEG research in 2018. I continue to explore mathematical modeling and
+time-series analysis. See [research]({{ '/research/' | relative_url }}) for
+the conference abstract and forecasting experiments.
+
 CTFs regularly, mostly with my team at Comcast, plus OSINT search parties on my
 own. Bug bounty on Bugcrowd. Currently working toward OSAI, OffSec's AI red
 team cert. Attacking LLMs, RAG pipelines and multi-agent systems is the same
